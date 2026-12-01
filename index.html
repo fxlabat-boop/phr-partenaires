@@ -9,6 +9,10 @@
 <meta name="theme-color" content="#4f46e5">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PHR Partenaires">
 <style>
   html, body { margin: 0; height: 100%; background: #f4f5fb; }
   iframe { display: block; border: 0; width: 100%; height: 100vh; height: 100dvh; }
@@ -21,5 +25,9 @@
 <iframe id="app" title="Espace partenaires PHR GESTION" allow="clipboard-write; clipboard-read"
   src="https://script.google.com/macros/s/AKfycbxw-pxMW7tVRX-Ui4veBe3ZKB7S7bI34E_syGtfVfwzSObySQk5aIZNGb0dhkG3PfhaWg/exec"></iframe>
 <noscript><p class="secours">Activez JavaScript pour utiliser l'espace partenaires.</p></noscript>
+<script>
+  // Installation comme application (Android : menu ⋮ › « Installer l'application » / iPhone : Partager › « Sur l'écran d'accueil »).
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function () {});
+</script>
 </body>
 </html>
