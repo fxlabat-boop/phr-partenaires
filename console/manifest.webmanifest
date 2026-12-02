@@ -1,0 +1,18 @@
+{
+  "id": "/console/",
+  "name": "Console PHR",
+  "short_name": "Console PHR",
+  "description": "Console des gestionnaires de PHR GESTION.",
+  "lang": "fr",
+  "start_url": "/console/?app=1",
+  "scope": "/console/",
+  "display": "standalone",
+  "background_color": "#f4f5fb",
+  "theme_color": "#241E91",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
